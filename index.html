@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>인천형 SEL 아카이브</title>
+  <meta name="description" content="경청에서 동행으로 – 인천형 사회정서학습 자료와 성취기준 맵핑을 한곳에서 찾아보는 아카이브">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23e8706f'/%3E%3Cpath d='M9 17a7 7 0 0 1 14 0' stroke='white' stroke-width='3' fill='none' stroke-linecap='round'/%3E%3Ccircle cx='16' cy='21' r='2.5' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="#/">
+        <!-- 표지: 인천형 SEL 프레임워크(가운데 인간다움 + 5대 역량 고리)를 줄인 모양. app.js가 그려 넣습니다. -->
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="15.5" fill="#ffecc9"/>
+          <circle cx="16" cy="16" r="11.5" fill="none" stroke="#f2a21b" stroke-width="5"/>
+          <circle cx="16" cy="16" r="5.6" fill="#e8706f"/>
+        </svg>
+        <span>인천형 SEL 아카이브<small>경청에서 동행으로</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#/about" data-r="about" style="--tc:var(--t1);--tb:var(--t1-bg)"><span class="dot"></span>인천형 SEL</a>
+        <a href="#/design" data-r="design" style="--tc:var(--t2);--tb:var(--t2-bg)"><span class="dot"></span>수업 설계</a>
+        <a href="#/family" data-r="family" style="--tc:var(--t3);--tb:var(--t3-bg)"><span class="dot"></span>가정 연계</a>
+        <a href="#/cross" data-r="cross" style="--tc:var(--t6);--tb:var(--t6-bg)"><span class="dot"></span>범교과</a>
+        <a href="#/library" data-r="library" style="--tc:var(--t4);--tb:var(--t4-bg)"><span class="dot"></span>자료실</a>
+        <a href="#/sites" data-r="sites" style="--tc:var(--t5);--tb:var(--t5-bg)"><span class="dot"></span>관련사이트</a>
+      </nav>
+      <button class="menu-btn" id="menuBtn" aria-label="메뉴 열기" aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="foot">
+    <div class="wrap">
+      <div>
+        <b>인천형 사회정서학습 아카이브</b> · 인천 사회정서학습 TF 정리<br>
+        내용 출처: 2026 인천 사회정서학습(SEL) 기본계획 · 2026 인천형 사회정서학습 리플렛 · 2026 인천형 사회정서학습 교육과정 도움자료(인천교육-2026-0247) · 인천형 SEL DB(교과 성취기준-역량 연결, 2026. 12.)
+      </div>
+      <div>
+        수업 설계 바구니는 이 브라우저에만 저장되며 서버로 전송되지 않습니다.<br>
+        수업 자료 받기: <a href="https://edu-i.ice.go.kr/index.do?link=sel_adv" target="_blank" rel="noopener">인천교육플랫폼 에듀아이 · 사회정서학습(SEL)</a>
+      </div>
+    </div>
+  </footer>
+
+  <button class="basket-fab" id="basketFab" hidden>
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18l-2 13H5L3 6Z"/><path d="M8 6a4 4 0 0 1 8 0"/></svg>
+    수업 설계 바구니 <span class="cnt" id="basketCnt">0</span>
+  </button>
+  <div class="drawer-bg" id="drawerBg"></div>
+  <aside class="drawer" id="drawer" aria-label="수업 설계 바구니"></aside>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <div id="print-area"></div>
+
+  <script src="data.js"></script>
+  <script src="map-data.js"></script>
+  <script src="curriculum-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
